@@ -4,7 +4,7 @@ Each round completes one feature or repair. Future items are planned, not implem
 
 ## Current round
 
-core-server-skeleton
+provider-adapters
 
 ## Roadmap
 
@@ -33,7 +33,7 @@ Acceptance:
 - Codex adapter implementation
 - Provider auto-detection
 
-Implementation: `server/core/providers.py - auto_detect_available() function`
+Implementation: `server/core/providers.py - auto_detect_available() function and Provider ABC`
 
 Tests: `tests/test_provider_auto_detect.py - test auto-detection`
 
