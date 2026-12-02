@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "current_feature": "core-server-skeleton",
+  "current_feature": "provider-adapters",
   "features": [
     {
       "id": "core-server-skeleton",
@@ -42,7 +42,7 @@
         "Provider auto-detection"
       ],
       "implementation": [
-        "server/core/providers.py - auto_detect_available() function"
+        "server/core/providers.py - auto_detect_available() function and Provider ABC"
       ],
       "tests": [
         "tests/test_provider_auto_detect.py - test auto-detection"
@@ -50,8 +50,8 @@
     },
     {
       "id": "session-persistence",
-      "title": "Session Persistence (SQLite)",
       "status": "planned",
+      "title": "Session Persistence (SQLite)",
       "acceptance": [
         "SQLite database for session storage",
         "Persist session history and state",
@@ -62,8 +62,8 @@
     },
     {
       "id": "auth-remote-access",
-      "title": "Authentication & Remote Access",
       "status": "planned",
+      "title": "Authentication & Remote Access",
       "acceptance": [
         "Token-based authentication",
         "Remote client connection support",
@@ -74,8 +74,8 @@
     },
     {
       "id": "mobile-responsive-ui",
-      "title": "Mobile-Responsive Web UI",
       "status": "planned",
+      "title": "Mobile-Responsive Web UI",
       "acceptance": [
         "Responsive design for mobile browsers",
         "Touch-friendly terminal interaction",
